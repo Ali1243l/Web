@@ -1,5 +1,5 @@
 {
-  "name": "Ludex Store",
+  "name": "Ludex Web",
   "description": "A digital games store built with Next.js and Supabase.",
   "requestFramePermissions": []
 }

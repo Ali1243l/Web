@@ -9,7 +9,7 @@ import BlockGuard from '@/components/BlockGuard'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Ludex Store - متجر الألعاب الرقمية',
+  title: 'Ludex Web - متجر الألعاب الرقمية',
   description: 'أفضل متجر لشراء الألعاب والمنتجات الرقمية بأمان وسرعة',
 }
 

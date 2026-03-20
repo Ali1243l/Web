@@ -1,7 +1,7 @@
 export const translations = {
   ar: {
     // General
-    "app.name": "Ludex Store",
+    "app.name": "Ludex Web",
     "common.loading": "جاري التحميل...",
     "common.error": "حدث خطأ",
     "common.success": "نجاح",
@@ -104,7 +104,7 @@ export const translations = {
   },
   en: {
     // General
-    "app.name": "Ludex Store",
+    "app.name": "Ludex Web",
     "common.loading": "Loading...",
     "common.error": "An error occurred",
     "common.success": "Success",
@@ -187,7 +187,7 @@ export const translations = {
     "settings.save.success": "✅ Preferences saved successfully!",
     // Auth
     "auth.login.title": "Login",
-    "auth.login.subtitle": "Welcome back to Ludex Store",
+    "auth.login.subtitle": "Welcome back to Ludex Web",
     "auth.email": "Email Address",
     "auth.password": "Password",
     "auth.password.new": "Password (6+ characters)",

@@ -34,7 +34,7 @@ const defaultPreferences: Preferences = {
 
 const defaultStoreSettings: StoreSettings = {
   usd_to_iqd_rate: 1500,
-  store_name: 'Ludex Store',
+  store_name: 'Ludex Web',
   maintenance_mode: false
 }
 
@@ -57,7 +57,7 @@ export function SettingsProvider({ children }: { children: React.ReactNode }) {
     if (data) {
       setStoreSettings({
         usd_to_iqd_rate: data.usd_to_iqd_rate || 1500,
-        store_name: data.store_name || 'Ludex Store',
+        store_name: data.store_name || 'Ludex Web',
         maintenance_mode: data.maintenance_mode || false
       })
     }

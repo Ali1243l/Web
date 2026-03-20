@@ -6,7 +6,7 @@ ADD COLUMN IF NOT EXISTS preferences jsonb DEFAULT '{"language": "ar", "currency
 CREATE TABLE IF NOT EXISTS public.store_settings (
   id integer PRIMARY KEY DEFAULT 1, -- نستخدم ID 1 دائماً لأننا نريد صفاً واحداً للإعدادات
   usd_to_iqd_rate numeric(10,2) DEFAULT 1500.00 NOT NULL,
-  store_name text DEFAULT 'Ludex Store',
+  store_name text DEFAULT 'Ludex Web',
   maintenance_mode boolean DEFAULT false,
   updated_at timestamp with time zone DEFAULT timezone('utc'::text, now()) NOT NULL
 );
