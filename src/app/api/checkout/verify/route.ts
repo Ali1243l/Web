@@ -7,9 +7,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Stripe is not configured' }, { status: 500 })
   }
 
-  const stripe = new Stripe(process.env.STRIPE_SECRET_KEY, {
-    apiVersion: '2026-02-25.clover',
-  })
+  const stripe = new Stripe(process.env.STRIPE_SECRET_KEY)
 
   try {
     const { sessionId } = await req.json()
